@@ -63,6 +63,11 @@
 //#define Z_SERIAL_TX_PIN  42
 //#define Z_SERIAL_RX_PIN  65
 
+// SRK Nozzle heater moved from D10 to D9; D10 now drives an external relay
+// for manually-controlled (M106/M107) part-cooling fan
+#define HEATER_0_PIN   9
+#define FAN0_PIN      10
+
 
 
 
